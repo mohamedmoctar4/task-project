@@ -1,6 +1,7 @@
 <?php
 
 namespace App\Models;
+//Salut
 
 // use Illuminate\Contracts\Auth\MustVerifyEmail;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
