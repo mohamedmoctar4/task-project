@@ -1,4 +1,4 @@
-FROM php:8.2-cli
+FROM php:8.0.30-cli
 
 WORKDIR /var/www
 
